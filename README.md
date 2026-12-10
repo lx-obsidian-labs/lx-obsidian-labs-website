@@ -25,7 +25,7 @@ Modern, conversion-focused website built with Next.js App Router, Tailwind CSS, 
 ## Local Development
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
@@ -33,7 +33,7 @@ Open `http://localhost:3000`.
 
 ## Environment Variables
 
-Copy `.env.example` to `.env.local` and set values as needed:
+Create `.env.local` directly; this repository does not include an `.env.example` file. Set values as needed:
 
 ```bash
 RESEND_API_KEY=
